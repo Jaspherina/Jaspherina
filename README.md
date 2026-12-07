@@ -64,8 +64,7 @@ fuel: ramen noodles 🍜
 <div align="left">
 
 ### ᢉ𐭩 GitHub Stats
-  
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaspherina&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=00D9FF&icon_color=4DA8FF&text_color=E8E4F5" alt="GitHub stats" />  
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jaspherina&hide_border=true&background=0D1B2A&ring=00D9FF&fire=4DA8FF&currStreakLabel=00D9FF&sideLabels=E8E4F5&currStreakNum=E8E4F5&sideNums=E8E4F5&dates=A99FC4" alt="Streak stats" /> 
 
 </div>
