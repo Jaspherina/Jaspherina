@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323+Code&duration=2500&size=25&pause=1000&color=81E2F2&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Kelly+%F0%9F%8C%8C;Cybersecurity+student+%F0%9F%8E%92;Future+GRC+analyst+%E2%9C%A6;Risk+%C2%B7+Compliance+%C2%B7+Controls" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323+Code&duration=2500&size=25&pause=1000&color=81E2F2&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Kelly+%F0%9F%8C%8C;Cybersecurity+student+%F0%9F%8E%92;Exploring+Vulnerability+n+Exposure+%E2%9C%A6;CVE+analysis+%C2%B7+NIST+%C2%B7+Network+Security" alt="Typing intro" />
 
-<sub>🔒 governance · risk · compliance &nbsp;|&nbsp; 🍜 powered by noodles & ramen &nbsp;|&nbsp; 🎮 gamer at heart</sub>
+<sub>🔒 vulnerability management · risk · network security &nbsp;|&nbsp; 🍜 powered by noodles & ramen &nbsp;|&nbsp; 🎮 gamer at heart</sub>
 
 </div>
 
@@ -13,14 +13,14 @@
 ```yaml
 name: Kelly G :) 
 role: cybersecurity-focused student 🎒 (still learning the cyberworld!)
-focus: risk management, compliance-driven prevention, control analysis
+focus: risk/vulnerability management, compliance-driven prevention
 offline: gaming 🎮, c-drama & k-drama 📺, chilling ☁️
 fuel: ramen noodles 🍜
 ```
 
 ### ⌁ Currently Working On
 
-- 💻 Building foundational skills in **Governance, Risk & Compliance (GRC)**
+- 💻 Building foundational skills in **Vulnerability/Threat/Risk**
 - 🕹️ Exploring **secure systems** and **defensive security** concepts
 - 🏆 **CTF → GRC Risk Assessment:** turning a CTF findings into a full risk report with risk ratings, NIST 800-53 control mapping, a security policy, and a risk register *(in progress ✨)*
 
@@ -31,6 +31,14 @@ fuel: ramen noodles 🍜
 ![Java](https://img.shields.io/badge/Java-F8B4C4?style=for-the-badge&logo=openjdk&logoColor=3B3355)
 ![SQL](https://img.shields.io/badge/SQL-B9D7F7?style=for-the-badge&logo=mysql&logoColor=3B3355)
 ![C](https://img.shields.io/badge/C-C9B8F5?style=for-the-badge&logo=c&logoColor=3B3355)
+
+**🔍 Vulnerability Management & Threat Intelligence**
+
+| 🩹 Identification | 📊 Prioritization | 🌐 Threat Intelligence |
+|:---:|:---:|:---:|
+| CVE | CVSS v3.1/v4.0 | NVD |
+| CWE | EPSS | CISA KEV |
+| CPE | Risk-Based Prioritization | VulnCheck |
 
 **📜 Frameworks & Regulations**
 
@@ -57,8 +65,7 @@ fuel: ramen noodles 🍜
 
 ### ᢉ𐭩 GitHub Stats
   
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaspherina&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=00D9FF&icon_color=4DA8FF&text_color=E8E4F5" alt="GitHub stats" /> 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaspherina&layout=compact&hide_border=true&bg_color=0D1B2A&title_color=00D9FF&text_color=E8E4F5" alt="Top languages" /> 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jaspherina&show_icons=true&hide_border=true&bg_color=0D1B2A&title_color=00D9FF&icon_color=4DA8FF&text_color=E8E4F5" alt="GitHub stats" />  
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jaspherina&hide_border=true&background=0D1B2A&ring=00D9FF&fire=4DA8FF&currStreakLabel=00D9FF&sideLabels=E8E4F5&currStreakNum=E8E4F5&sideNums=E8E4F5&dates=A99FC4" alt="Streak stats" /> 
 
 </div>
