@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323+Code&duration=2500&size=25&pause=1000&color=81E2F2&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Kelly+%F0%9F%8C%8C;Cybersecurity+student+%F0%9F%8E%92;Exploring+Vulnerability+n+Exposure+%E2%9C%A6;CVE+analysis+%C2%B7+NIST+%C2%B7+Network+Security" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323+Code&duration=2500&size=25&pause=1000&color=81E2F2&center=true&vCenter=true&width=520&lines=Hi+there%2C+I'm+Kelly+%F0%9F%8C%8C;Cybersecurity+student+%F0%9F%8E%92;Exploring+Cyber+Underwriting+%E2%9C%A6;GRC+%C2%B7+Risk+%C2%B7+TPRM+" alt="Typing intro" />
 
-<sub>🔒 vulnerability management · risk · network security &nbsp;|&nbsp; 🍜 powered by noodles & ramen &nbsp;|&nbsp; 🎮 gamer at heart</sub>
+<sub>🔒 grc · risk · cyber underwriting &nbsp;|&nbsp; 🍜 powered by noodles & ramen &nbsp;|&nbsp; 🎮 gamer at heart</sub>
 
 </div>
 
@@ -13,16 +13,16 @@
 ```yaml
 name: Kelly G :) 
 role: cybersecurity-focused student 🎒 (still learning the cyberworld!)
-focus: risk/vulnerability management, compliance-driven prevention
+focus: TPRM, cyber underwriting, compliance-driven prevention
 offline: gaming 🎮, c-drama & k-drama 📺, chilling ☁️
 fuel: ramen noodles 🍜
 ```
 
-### ⌁ Currently Working On
+### 🚧 Currently Working On
 
-- 💻 Building foundational skills in **Vulnerability/Threat/Risk**
+- 💻 Building foundational skills in **TPRM/Cyber underwriting/Risk**
 - 🕹️ Exploring **secure systems** and **defensive security** concepts
-- 🏆 **CTF → GRC Risk Assessment:** turning a CTF findings into a full risk report with risk ratings, NIST 800-53 control mapping, a security policy, and a risk register *(in progress ✨)*
+- 🏆 **Enterprise SaaS → Third-Party Underwriting Review:** turning a cloud/SaaS security assessment of Discord into a full cyber underwriting report with loss scenarios, account takeover & FERPA liability analysis, NIST CSF control mapping, and policy subjectivities *(in progress ✨)*
 
 ### ⌂ Toolbox
 
@@ -32,13 +32,13 @@ fuel: ramen noodles 🍜
 ![SQL](https://img.shields.io/badge/SQL-B9D7F7?style=for-the-badge&logo=mysql&logoColor=3B3355)
 ![C](https://img.shields.io/badge/C-C9B8F5?style=for-the-badge&logo=c&logoColor=3B3355)
 
-**🔍 Vulnerability Management & Threat Intelligence**
+**🎯 Cyber Risk & Underwriting Fundamentals**
 
-| 🩹 Identification | 📊 Prioritization | 🌐 Threat Intelligence |
+| 🔍 Security Controls | 📊 Risk Assessment | 🌐 Vulnerability & Threat Data |
 |:---:|:---:|:---:|
-| CVE | CVSS v3.1/v4.0 | NVD |
-| CWE | EPSS | CISA KEV |
-| CPE | Risk-Based Prioritization | VulnCheck |
+| MFA & Access Control | Attack Surface Review | CVE & NVD |
+| Endpoint & Backup Hygiene | Business Impact Analysis | CISA KEV |
+| NIST CSF & CIS Controls | Vendor & SaaS Risk | Ransomware Trends |
 
 **📜 Frameworks & Regulations**
 
