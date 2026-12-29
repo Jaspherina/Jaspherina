@@ -22,7 +22,7 @@ fuel: ramen noodles 🍜
 
 - 💻 Building foundational skills in **TPRM/Cyber underwriting/Risk**
 - 🕹️ Exploring **secure systems** and **defensive security** concepts
-- 🏆 **Enterprise SaaS → Third-Party Underwriting Review:** turning a cloud/SaaS security assessment of Discord into a full cyber underwriting report with loss scenarios, account takeover & FERPA liability analysis, NIST CSF control mapping, and policy subjectivities *(in progress ✨)*
+- 🏆 **🏆 Shadow SaaS Underwriting Review:** cyber underwriting report on a fictional university's unmanaged Discord use, with loss scenarios, ATO & FERPA analysis, NIST CSF mapping, and policy subjectivities (in progress ✨)*
 
 ### ⌂ Toolbox
 
