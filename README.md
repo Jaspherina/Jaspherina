@@ -31,6 +31,7 @@ fuel: ramen noodles 🍜
 ![Java](https://img.shields.io/badge/Java-F8B4C4?style=for-the-badge&logo=openjdk&logoColor=3B3355)
 ![SQL](https://img.shields.io/badge/SQL-B9D7F7?style=for-the-badge&logo=mysql&logoColor=3B3355)
 ![C](https://img.shields.io/badge/C-C9B8F5?style=for-the-badge&logo=c&logoColor=3B3355)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 
 **🎯 Cyber Risk & Underwriting Fundamentals**
 
